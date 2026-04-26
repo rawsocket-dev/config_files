@@ -1,0 +1,9 @@
+convert:
+    auto: no
+    tmpdir: /dev/shm
+    copy_album_art: yes
+    never_convert_lossy_files: yes
+    format: opus
+    formats:
+        opus:
+            command: opusenc --bitrate 192 "$source" "$dest"

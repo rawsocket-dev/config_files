@@ -1,0 +1,21 @@
+include:
+    - config.d/global.yaml
+    - config.d/plugins.yaml
+    - config.d/bucket.yaml
+    - config.d/import.yaml
+    - config.d/match.yaml
+    - config.d/plugin_convert.yaml
+    - config.d/plugin_embedart.yaml
+#    - config.d/plugin_extrafiles.yaml
+    - config.d/plugin_fetchart.yaml
+    - config.d/plugin_lastgenre.yaml
+    - config.d/plugins_misc.yaml
+    - config.d/plugin_zero.yaml
+    - config.d/item_fields.yaml
+    - config.d/album_fields.yaml
+
+paths:
+    default: %bucket{$albumartist,alpha}/$albumartist/$album%if{$year, ($year)}%aunique{albumartist album year, albumtype label catalognum albumdisambig}%if{$format, [$format%if{$mediatype, - $mediatype}]}/%if{$multidisc,$disc-}$track - $title
+    singleton: %bucket{$albumartist,alpha}/$albumartist/$title%if{$year, ($year)}%if{$format, [%if{$bitdepth,$bitdepth-Bit $format,$format}]}/$title
+    comp: Various Artists/$album%if{$year, ($year)}%if{$format, [%if{$bitdepth,$bitdepth-Bit $format,$format_name_probably}%if{$mediatype, - $mediatype}]}/%if{$multidisc,$disc-}$track - $artist - $title
+    albumtype:soundtrack: Soundtracks/$album%if{$year, ($year)}%if{$format, [%if{$bitdepth,$bitdepth-Bit $format,$format_name_probably}%if{$mediatype, - $mediatype}]}/%if{$multidisc,$disc-}$track - $title

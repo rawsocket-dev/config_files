@@ -1,0 +1,6 @@
+fetchart:
+    auto: yes
+    sources: filesystem coverartarchive itunes amazon albumart google fanarttv
+    google_key: 
+    fanarttv_key:
+    high_resolution: yes

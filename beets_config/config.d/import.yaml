@@ -1,0 +1,13 @@
+import:
+    log: beetslog.txt
+    move: yes
+    copy: no
+    write: yes
+    duplicate_action: ask
+    incremental: yes
+    incremental_skip_later: no
+    from_scratch: yes
+    resume: ask
+    none_rec_action: ask
+    languages: []
+    bell: yes

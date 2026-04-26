@@ -1,0 +1,21 @@
+directory: /music/Sorted
+library: /home/seitz/.config/beets/library.db
+clutter: ["Thumbs.DB", ".DS_Store", "*.m3u", ".pls", "*.jpg", "*.png"]
+ignore: [".*", "*~", "System Volume Information"]
+asciify_paths: yes
+threaded: yes
+timeout: 5.0
+original_date: yes
+va_name: 'Various Artists'
+path_sep_replace: '-'
+ui:
+    color: yes
+
+replace:
+    '[\\/]': ' - '
+    '^\.': ''
+    '[\x00-\x1f]': ' - '
+    '[<>:"\?\*\|]+': ''
+    '\.$': ''
+    '\s+$': ''
+    '^\s+': ''

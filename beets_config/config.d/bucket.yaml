@@ -1,0 +1,34 @@
+bucket:
+    # TODO: Deal with Various Artists/Various Artists/ Problem
+    bucket_alpha:
+    - '_'
+    - '0-9'
+    - 'A'
+    - 'B'
+    - 'C'
+    - 'D'
+    - 'E'
+    - 'F'
+    - 'G'
+    - 'H'
+    - 'I'
+    - 'J'
+    - 'K'
+    - 'L'
+    - 'M'
+    - 'N'
+    - 'O'
+    - 'P'
+    - 'Q'
+    - 'R'
+    - 'S'
+    - 'T'
+    - 'U'
+    - 'V'
+    - 'W'
+    - 'X'
+    - 'Y'
+    - 'Z'
+    bucket_alpha_regex:
+        '_': ^[^0-9a-zA-Z]
+    extrapolate: no

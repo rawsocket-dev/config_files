@@ -1,0 +1,14 @@
+chroma:
+    auto: yes
+
+scrub:
+    auto: yes
+
+duplicates:
+    album: yes
+    full: yes
+
+musicbrainz:
+    host: 
+    https: no
+    ratelimit: 100

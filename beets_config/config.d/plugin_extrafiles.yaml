@@ -1,0 +1,25 @@
+extrafiles:
+    patterns:
+        artworkdir:
+          - '[aA]rtwork/'
+          - '[aA]rtworks/'
+          - '[aA]rt/'
+          - '[cC]overs/'
+        artworkfiles:
+          - '*.[pP][nN][gG]'
+          - '*.[jJ][pP][gG]'
+          - '*.[jJ][pP][eE][gG]'
+          - '*.[gG][iI][fF]'
+          - '*.[pP][dD][fF]'
+        scansdir:
+          - '[sS]cans/'
+        logncue:
+          - '*.cue'
+          - '*.log'
+          - '*.accurip'
+          - '*.txt'
+    paths:
+        artworkdir: $albumpath/Artwork
+        artworkfiles: $albumpath/Artwork/$filename
+        scansdir: $albumpath/Scans
+        logncue: $albumpath/$filename

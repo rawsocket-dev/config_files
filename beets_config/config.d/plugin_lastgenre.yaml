@@ -1,0 +1,7 @@
+lastgenre:
+    auto: yes
+    count: 3
+    fallback: ''
+    force: yes
+    source: album
+    separator: '; '

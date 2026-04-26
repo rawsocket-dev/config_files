@@ -1,0 +1,56 @@
+item_fields:
+    bootleg: 1 if albumstatus in ['Bootleg'] else 0
+    mediatype: |
+        mediaList = {
+            # CD variants
+            "CD":                        "CD",
+            "Enhanced CD":               "CD",
+            "CDDA":                      "CD",
+            "Copy Control CD":           "CD",
+            "DTS CD":                    "CD",
+            "DualDisc":                  "CD",
+            "8cm CD":                    "CD",
+            "CD+G":                      "CD",
+            "Blu-spec CD":               "CD",
+            "HQCD":                      "CD",
+            "CD (LP)":                   "CD",
+            "HDCD":                      "HDCD",
+            "SHM-CD":                    "SHM-CD",
+            "CDr":                       "CDr",
+            "CD-R":                      "CDr",
+            # Digital
+            "Digital Media":             "WEB",
+            "File":                      "WEB",
+            "WEB":                       "WEB",
+            "USB Flash Drive":           "WEB",
+            # Vinyl
+            "Vinyl":                     "Vinyl",
+            '12" Vinyl':                 "Vinyl",
+            '10" Vinyl':                 "Vinyl",
+            '7" Vinyl':                  "Vinyl",
+            "Phonograph record":         "Vinyl",
+            "Flexi-disc":                "Vinyl",
+            # Tape
+            "Cassette":                  "Cassette",
+            "DCC":                       "Cassette",
+            "Reel-to-reel":              "Tape",
+            # SACD variants
+            "SACD":                      "SACD",
+            "SACD (2 channels)":         "SACD",
+            "SACD (multichannel)":       "SACD",
+            "Hybrid SACD":               "SACD",
+            "Hybrid SACD (SACD layer)":  "SACD",
+            "Hybrid SACD (CD layer)":    "CD",
+            "SHM-SACD":                  "SACD",
+            "SHM-SACD (2 channels)":     "SACD",
+            # DVD / Blu-ray
+            "DVD-Audio":                 "DVD-A",
+            "DVD":                       "DVD",
+            "DVD-Video":                 "DVD",
+            "Blu-ray":                   "Blu-ray",
+            # Other
+            "MiniDisc":                  "MD",
+            "VHS":                       "VHS",
+            "VCD":                       "VCD",
+        }
+        return mediaList.get(media, "")

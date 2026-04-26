@@ -1,0 +1,7 @@
+zero:
+    keep_fields: title artist album albumartist year track disc lyrics itunesadvisory
+                 images art genre genres media albumtype albumtypes
+                 mb_albumid mb_trackid mb_artistid mb_albumartistid
+                 mb_releasegroupid mb_releasetrackid
+                 label catalognum albumdisambig
+    update_database: yes

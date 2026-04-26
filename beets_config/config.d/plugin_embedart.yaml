@@ -1,0 +1,4 @@
+embedart:
+    auto: yes
+    remove_art_file: no
+    ifempty: yes

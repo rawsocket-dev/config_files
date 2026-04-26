@@ -1,0 +1,18 @@
+plugins:
+    - bucket
+    - badfiles
+    - chroma
+    - discogs
+    - duplicates
+    - edit
+    - fromfilename
+    - info
+    - inline
+    - mbsync
+    - musicbrainz
+    - scrub
+    - hook
+    - lastgenre
+    - missing
+    - rewrite
+    - zero

@@ -1,0 +1,36 @@
+album_fields:
+    format_name_probably: |
+        if not items:
+            return ""
+        fmt = (items[0].format or "").upper()
+        if not fmt:
+            return ""
+        if fmt != "MP3":
+            return items[0].format
+        bitrates = [item.bitrate / 1000.0 for item in items if item.bitrate]
+        if not bitrates:
+            return "MP3"
+        avg = sum(bitrates) / len(bitrates)
+        spread = max(bitrates) - min(bitrates)
+        # CBR: all tracks within 2 kbps of each other
+        if spread < 2.0:
+            cbr = round(avg)
+            for standard in (320, 256, 224, 192, 160, 128, 96, 64):
+                if abs(cbr - standard) <= 2:
+                    return str(standard)
+            return str(cbr)
+        # VBR: classify by average bitrate using LAME V-scale ranges
+        if avg >= 240:
+            return "V0"
+        elif avg >= 210:
+            return "V1"
+        elif avg >= 170:
+            return "V2"
+        elif avg >= 150:
+            return "V3"
+        else:
+            return "LOW"
+    first_letter: |
+        artist = items[0].albumartist if items else ""
+        return artist[0].upper() if artist else "?"
+    multidisc: 1 if len(set(i.disc for i in items if i.disc)) > 1 else 0
